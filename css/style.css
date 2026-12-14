@@ -1,6 +1,6 @@
 :root {
-  --blue: #1a73e8;
-  --blue-dark: #1558b0;
+  --blue: #3d9df3;
+  --blue-dark: #2584dc;
   --orange: #d6336c;
   --ink: #1d2433;
   --muted: #5b6578;
@@ -9,7 +9,7 @@
   --bg: #ffffff;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --blue: #6aa8ff; --blue-dark: #3d7fe0; --orange: #ff6b9a; --ink: #e8ecf3;
+  :root { --blue: #7cc0ff; --blue-dark: #4da8f7; --orange: #ff6b9a; --ink: #e8ecf3;
           --muted: #a3adbf; --line: #2b3345; --soft: #1a2030; --bg: #11151f; }
 }
 * { box-sizing: border-box; }
@@ -23,7 +23,6 @@ a:hover { color: var(--orange); }
 header.site { border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--bg); z-index: 5; }
 .bar { display: flex; align-items: center; justify-content: space-between; height: 62px; }
 .brand { font-weight: 700; font-size: 18px; color: var(--ink); text-decoration: none; }
-.brand::after { content: "."; color: var(--orange); }
 nav a { margin-left: 22px; color: var(--muted); text-decoration: none; font-weight: 500; }
 nav a.on, nav a:hover { color: var(--blue); }
 nav a.on { border-bottom: 2px solid var(--orange); padding-bottom: 3px; }
@@ -103,6 +102,6 @@ footer .links a { margin-left: 16px; color: var(--muted); }
 
 figure.cover img { border: 0; border-radius: 12px; aspect-ratio: 16 / 8; object-fit: cover; }
 .thumb { position: relative; margin: -20px -22px 14px; height: 150px; border-radius: 12px 12px 0 0; overflow: hidden;
-  background: linear-gradient(135deg, #1a73e8, #1558b0 60%, #d6336c); }
+  background: linear-gradient(135deg, #3d9df3, #2584dc 60%, #d6336c); }
 .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; position: relative; z-index: 1; }
 .thumb span { position: absolute; left: 18px; bottom: 14px; color: #fff; font-weight: 700; font-size: 20px; letter-spacing: .3px; }
