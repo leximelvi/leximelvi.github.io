@@ -48,4 +48,12 @@ grab images/soccer-injury-analysis/05.png "2025-03-12" "7.50.57"
 grab images/soccer-injury-analysis/06.png "2025-03-12" "7.49.38"
 grab images/soccer-injury-analysis/07.png "2025-03-12" "8.34.29"
 grab images/soccer-injury-analysis/08.png "2025-03-12" "8.34.52"
-echo; echo "Found $found, missing $missing."
+
+# Cover photos, downloaded from your original NYCDSA posts
+curl -sfL -o images/social-media-campaign/cover.png "https://nycdatascience.com/blog/wp-content/uploads/2025/08/alexandra-melville/screenshot-2025-08-18-at-24912-pm-129690-sBNmpoWw.png" && echo '✓ cover social-media-campaign' || echo '✗ cover social-media-campaign'
+# Shutterstock photo licensed through NYCDSA. Remove the # below only if you're cleared to reuse it:
+# curl -sfL -o images/ames-housing-ml/cover.jpg "https://nycdatascience.com/blog/wp-content/uploads/2025/06/alexandra-melville/shutterstock-503698819-746735-taMjVlEV-scaled.jpg" || curl -sfL -o images/ames-housing-ml/cover.jpg "https://nycdatascience.com/blog/wp-content/uploads/2025/07/alexandra-melville/shutterstock-503698819-746735-taMjVlEV-scaled.jpg" && echo '✓ cover ames-housing-ml'
+curl -sfL -o images/car-sales-shiny-app/cover.png "https://nycdatascience.com/blog/wp-content/uploads/2025/04/alexandra-melville/32070896-unknown-171960-Hqk3G8o3.png" && echo '✓ cover car-sales-shiny-app' || echo '✗ cover car-sales-shiny-app'
+# Shutterstock photo licensed through NYCDSA. Remove the # below only if you're cleared to reuse it:
+# curl -sfL -o images/soccer-injury-analysis/cover.jpg "https://nycdatascience.com/blog/wp-content/uploads/2025/03/alexandra-melville/shutterstock-2470279311-395332-okljKdXS-scaled.jpg" && echo '✓ cover soccer-injury-analysis'
+echo; echo "Charts found: $found, missing: $missing."
