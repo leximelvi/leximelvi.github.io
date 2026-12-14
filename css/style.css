@@ -109,3 +109,4 @@ figure.cover img { border: 0; border-radius: 12px; aspect-ratio: 16 / 8; object-
 .thumb span { position: absolute; left: 18px; bottom: 14px; color: #fff; font-weight: 700; font-size: 20px; letter-spacing: .3px; }
 
 @media (prefers-color-scheme: dark) { .btn.solid, .btn.solid:hover { color: #11151f; } }
+figure.cover figcaption { font-size: 13px; color: var(--muted); margin-top: 6px; }
