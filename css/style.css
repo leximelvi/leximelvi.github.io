@@ -24,6 +24,7 @@ a:hover { color: var(--orange); }
 header.site { border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--bg); z-index: 5; }
 .bar { display: flex; align-items: center; justify-content: space-between; height: 62px; }
 .brand { font-weight: 700; font-size: 18px; color: var(--ink); text-decoration: none; }
+.brand::after { content: "."; color: var(--orange); }
 nav a { margin-left: 22px; color: var(--muted); text-decoration: none; font-weight: 500; }
 nav a.on, nav a:hover { color: var(--link); }
 nav a.on { border-bottom: 2px solid var(--orange); padding-bottom: 3px; }
